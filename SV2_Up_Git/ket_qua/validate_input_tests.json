@@ -1,0 +1,224 @@
+[
+  {
+    "case": "1_valid_normal",
+    "is_valid": true,
+    "n_errors": 0,
+    "n_warnings": 0,
+    "missing_columns": [],
+    "forbidden_columns": [],
+    "type_errors_n": 0,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 0,
+    "demo_prob_p": 0.998212,
+    "ohe_check": {},
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "case": "2_missing_stalk_root_qmark",
+    "is_valid": true,
+    "n_errors": 0,
+    "n_warnings": 1,
+    "missing_columns": [],
+    "forbidden_columns": [],
+    "type_errors_n": 0,
+    "missing_values_n": 1,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 0,
+    "demo_prob_p": 0.971678,
+    "ohe_check": {
+      "cat__stalk-root_MISSING": 1.0
+    },
+    "errors": [],
+    "warnings": [
+      "Dòng 0, cột 'stalk-root': phát hiện ký hiệu thiếu '?', đã chuẩn hóa thành np.nan để pipeline xử lý."
+    ]
+  },
+  {
+    "case": "3_missing_non_stalk_root_none",
+    "is_valid": true,
+    "n_errors": 0,
+    "n_warnings": 1,
+    "missing_columns": [],
+    "forbidden_columns": [],
+    "type_errors_n": 0,
+    "missing_values_n": 1,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 0,
+    "demo_prob_p": 0.997368,
+    "ohe_check": {},
+    "errors": [],
+    "warnings": [
+      "Dòng 0, cột 'cap-color': giá trị thiếu (NaN/None) ở cột không có thiếu trong UCI. Pipeline sẽ xử lý qua SimpleImputer."
+    ]
+  },
+  {
+    "case": "4_missing_required_column",
+    "is_valid": false,
+    "n_errors": 1,
+    "n_warnings": 0,
+    "missing_columns": [
+      "odor"
+    ],
+    "forbidden_columns": [],
+    "type_errors_n": 0,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 0,
+    "demo_prob_p": null,
+    "ohe_check": {},
+    "errors": [
+      "Thiếu 1 cột bắt buộc của tập 'T3': ['odor']."
+    ],
+    "warnings": []
+  },
+  {
+    "case": "5a_forbidden_class_strict",
+    "is_valid": false,
+    "n_errors": 1,
+    "n_warnings": 0,
+    "missing_columns": [],
+    "forbidden_columns": [
+      "class",
+      "row_id"
+    ],
+    "type_errors_n": 0,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 0,
+    "demo_prob_p": 0.998212,
+    "ohe_check": {},
+    "errors": [
+      "Phát hiện cột bị cấm đưa vào mô hình: ['class', 'row_id']. Luôn loại bỏ ['class', 'fold', 'row_id', 'split'] khỏi đầu vào dự đoán."
+    ],
+    "warnings": []
+  },
+  {
+    "case": "5b_forbidden_class_strip",
+    "is_valid": true,
+    "n_errors": 0,
+    "n_warnings": 2,
+    "missing_columns": [],
+    "forbidden_columns": [
+      "class",
+      "row_id"
+    ],
+    "type_errors_n": 0,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 0,
+    "demo_prob_p": 0.998212,
+    "ohe_check": {},
+    "errors": [],
+    "warnings": [
+      "Phát hiện cột bị cấm đưa vào mô hình: ['class', 'row_id']. Luôn loại bỏ ['class', 'fold', 'row_id', 'split'] khỏi đầu vào dự đoán. Đã loại bỏ khỏi cleaned_df.",
+      "Phát hiện cột thừa ngoài schema của tập 'T3': ['note']. Đã loại bỏ khỏi cleaned_df."
+    ]
+  },
+  {
+    "case": "6_invalid_type",
+    "is_valid": false,
+    "n_errors": 2,
+    "n_warnings": 0,
+    "missing_columns": [],
+    "forbidden_columns": [],
+    "type_errors_n": 2,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 0,
+    "demo_prob_p": null,
+    "ohe_check": {},
+    "errors": [
+      "Dòng 0, cột 'cap-shape': sai kiểu dữ liệu (nhận int=123, yêu cầu str).",
+      "Dòng 0, cột 'bruises': sai kiểu dữ liệu (nhận bool=True, yêu cầu str)."
+    ],
+    "warnings": []
+  },
+  {
+    "case": "7_unseen_valid_uci_codes",
+    "is_valid": true,
+    "n_errors": 0,
+    "n_warnings": 3,
+    "missing_columns": [],
+    "forbidden_columns": [],
+    "type_errors_n": 0,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 3,
+    "unknown_codes_n": 0,
+    "demo_prob_p": 0.987027,
+    "ohe_check": {
+      "sum_ohe_stalk-root": 0.0,
+      "sum_ohe_veil-type": 0.0,
+      "sum_ohe_ring-type": 0.0
+    },
+    "errors": [],
+    "warnings": [
+      "Dòng 0, cột 'stalk-root': mã 'u' (cup) hợp lệ theo UCI nhưng có tần suất 0 trên tập phát triển; OneHotEncoder(handle_unknown='ignore') sẽ mã hóa cột này thành vector toàn 0.",
+      "Dòng 0, cột 'veil-type': mã 'u' (universal) hợp lệ theo UCI nhưng có tần suất 0 trên tập phát triển; OneHotEncoder(handle_unknown='ignore') sẽ mã hóa cột này thành vector toàn 0.",
+      "Dòng 0, cột 'ring-type': mã 'c' (cobwebby) hợp lệ theo UCI nhưng có tần suất 0 trên tập phát triển; OneHotEncoder(handle_unknown='ignore') sẽ mã hóa cột này thành vector toàn 0."
+    ]
+  },
+  {
+    "case": "8a_out_of_domain_strict",
+    "is_valid": false,
+    "n_errors": 2,
+    "n_warnings": 0,
+    "missing_columns": [],
+    "forbidden_columns": [],
+    "type_errors_n": 0,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 2,
+    "demo_prob_p": 0.978245,
+    "ohe_check": {
+      "sum_ohe_odor": 0.0,
+      "sum_ohe_cap-color": 0.0
+    },
+    "errors": [
+      "Dòng 0, cột 'cap-color': mã lạ ngoài miền UCI 'neon' (mã hợp lệ: ['b', 'c', 'e', 'g', 'n', 'p', 'r', 'u', 'w', 'y']). Ở chế độ pipeline không chặn, OneHotEncoder(handle_unknown='ignore') mã hóa thành vector 0.",
+      "Dòng 0, cột 'odor': mã lạ ngoài miền UCI 'z' (mã hợp lệ: ['a', 'c', 'f', 'l', 'm', 'n', 'p', 's', 'y']). Ở chế độ pipeline không chặn, OneHotEncoder(handle_unknown='ignore') mã hóa thành vector 0."
+    ],
+    "warnings": []
+  },
+  {
+    "case": "8b_out_of_domain_permissive",
+    "is_valid": true,
+    "n_errors": 0,
+    "n_warnings": 2,
+    "missing_columns": [],
+    "forbidden_columns": [],
+    "type_errors_n": 0,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 2,
+    "demo_prob_p": 0.978245,
+    "ohe_check": {
+      "sum_ohe_odor": 0.0,
+      "sum_ohe_cap-color": 0.0
+    },
+    "errors": [],
+    "warnings": [
+      "Dòng 0, cột 'cap-color': mã lạ ngoài miền UCI 'neon' (mã hợp lệ: ['b', 'c', 'e', 'g', 'n', 'p', 'r', 'u', 'w', 'y']). Đã cho phép qua ở chế độ không nghiêm ngặt; OneHotEncoder(handle_unknown='ignore') sẽ mã hóa thành vector toàn 0.",
+      "Dòng 0, cột 'odor': mã lạ ngoài miền UCI 'z' (mã hợp lệ: ['a', 'c', 'f', 'l', 'm', 'n', 'p', 's', 'y']). Đã cho phép qua ở chế độ không nghiêm ngặt; OneHotEncoder(handle_unknown='ignore') sẽ mã hóa thành vector toàn 0."
+    ]
+  },
+  {
+    "case": "9_renamed_column_bruises_qmark",
+    "is_valid": true,
+    "n_errors": 0,
+    "n_warnings": 1,
+    "missing_columns": [],
+    "forbidden_columns": [],
+    "type_errors_n": 0,
+    "missing_values_n": 0,
+    "unseen_valid_codes_n": 0,
+    "unknown_codes_n": 0,
+    "demo_prob_p": 0.998212,
+    "ohe_check": {},
+    "errors": [],
+    "warnings": [
+      "Đã chuẩn hóa tên cột 'bruises?' -> 'bruises' theo quy ước nhóm."
+    ]
+  }
+]

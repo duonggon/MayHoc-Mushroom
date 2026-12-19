@@ -1,0 +1,178 @@
+{
+  "owner": "SV2",
+  "target_recipients": [
+    "SV3",
+    "SV5",
+    "SV6"
+  ],
+  "status": "provisional_control_config_not_locked_model",
+  "note": "Cấu hình đối chứng giúp SV3 tái lập chính xác mốc tiền xử lý và ablation của SV2 trước khi benchmark tối thiểu 4 mô hình. Chưa khóa mô hình chính hay kịch bản cuối.",
+  "data_integrity": {
+    "data_sha256_normalized": "5f337a91aba07bec5caaad73decfce48dcc34b265e8fe864652699ef39a5178e",
+    "split_manifest_sha256": "0d9f083203d10eae2fc6f6122354364cd25ee21e8a608a5def6e0edf09627e73",
+    "scope": "development_only (6499 rows, test 1625 rows locked)"
+  },
+  "cv_protocol": {
+    "seed": 42,
+    "splitter": "StratifiedKFold",
+    "n_folds": 5,
+    "threshold": 0.5,
+    "primary_metric": "F2 for p",
+    "cost_assumption_provisional": {
+      "C_FN": 10.0,
+      "C_FP": 1.0
+    }
+  },
+  "reference_estimator_provisional": {
+    "class": "sklearn.linear_model.LogisticRegression",
+    "params": {
+      "max_iter": 1000,
+      "solver": "lbfgs",
+      "random_state": 42
+    },
+    "complexity_rank": 1
+  },
+  "preprocessing": {
+    "module": "preprocessing.py",
+    "function": "build_pipeline(estimator, feature_set, missing_strategy)",
+    "recommended_missing_strategy": "missing_label",
+    "alternative_missing_strategy": "most_frequent",
+    "encoder": "OneHotEncoder(handle_unknown='ignore', sparse_output=False)",
+    "drop_constant_default": false,
+    "feature_sets": {
+      "T3_full": [
+        "cap-shape",
+        "cap-surface",
+        "cap-color",
+        "bruises",
+        "odor",
+        "gill-attachment",
+        "gill-spacing",
+        "gill-size",
+        "gill-color",
+        "stalk-shape",
+        "stalk-root",
+        "stalk-surface-above-ring",
+        "stalk-surface-below-ring",
+        "stalk-color-above-ring",
+        "stalk-color-below-ring",
+        "veil-type",
+        "veil-color",
+        "ring-number",
+        "ring-type",
+        "spore-print-color",
+        "population",
+        "habitat"
+      ],
+      "T3_drop_odor": [
+        "cap-shape",
+        "cap-surface",
+        "cap-color",
+        "bruises",
+        "gill-attachment",
+        "gill-spacing",
+        "gill-size",
+        "gill-color",
+        "stalk-shape",
+        "stalk-root",
+        "stalk-surface-above-ring",
+        "stalk-surface-below-ring",
+        "stalk-color-above-ring",
+        "stalk-color-below-ring",
+        "veil-type",
+        "veil-color",
+        "ring-number",
+        "ring-type",
+        "spore-print-color",
+        "population",
+        "habitat"
+      ],
+      "T3_drop_cap": [
+        "bruises",
+        "odor",
+        "gill-attachment",
+        "gill-spacing",
+        "gill-size",
+        "gill-color",
+        "stalk-shape",
+        "stalk-root",
+        "stalk-surface-above-ring",
+        "stalk-surface-below-ring",
+        "stalk-color-above-ring",
+        "stalk-color-below-ring",
+        "veil-type",
+        "veil-color",
+        "ring-number",
+        "ring-type",
+        "spore-print-color",
+        "population",
+        "habitat"
+      ],
+      "T3_drop_stalk": [
+        "cap-shape",
+        "cap-surface",
+        "cap-color",
+        "bruises",
+        "odor",
+        "gill-attachment",
+        "gill-spacing",
+        "gill-size",
+        "gill-color",
+        "veil-type",
+        "veil-color",
+        "ring-number",
+        "ring-type",
+        "spore-print-color",
+        "population",
+        "habitat"
+      ],
+      "T2_early": [
+        "cap-shape",
+        "cap-surface",
+        "cap-color",
+        "bruises",
+        "odor",
+        "gill-attachment",
+        "gill-spacing",
+        "gill-size",
+        "gill-color",
+        "stalk-shape",
+        "stalk-root",
+        "stalk-surface-above-ring",
+        "stalk-surface-below-ring",
+        "stalk-color-above-ring",
+        "stalk-color-below-ring",
+        "veil-type",
+        "veil-color",
+        "ring-number",
+        "ring-type",
+        "population",
+        "habitat"
+      ]
+    }
+  },
+  "expected_reference_metrics_dev_5fold": {
+    "T3_full__missing_label": {
+      "n_encoded_features": 117,
+      "f2_mean": 0.998978,
+      "fn_total": 4,
+      "fp_total": 0,
+      "brier_oof": 0.000834
+    },
+    "T3_full__most_frequent": {
+      "n_encoded_features": 116,
+      "f2_mean": 0.998978,
+      "fn_total": 4,
+      "fp_total": 0,
+      "brier_oof": 0.000907
+    }
+  },
+  "environment_versions": {
+    "python": "3.12.10",
+    "numpy": "2.4.0",
+    "pandas": "3.0.6",
+    "sklearn": "1.10.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.6.0"
+  }
+}

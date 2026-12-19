@@ -1,0 +1,946 @@
+{
+  "schema_version": "1.0",
+  "owner": "SV2 (Nhóm 5 - UCI Mushroom)",
+  "dataset": {
+    "name": "UCI Mushroom",
+    "uci_id": 73,
+    "source_uci": "https://archive.ics.uci.edu/dataset/73/mushroom",
+    "doi": "https://doi.org/10.24432/C5959T",
+    "license": "CC BY 4.0",
+    "data_sha256_normalized": "5f337a91aba07bec5caaad73decfce48dcc34b265e8fe864652699ef39a5178e",
+    "split_manifest_sha256": "0d9f083203d10eae2fc6f6122354364cd25ee21e8a608a5def6e0edf09627e73"
+  },
+  "academic_disclaimer": "Kết quả chỉ dùng cho bài tập học thuật. Nhãn p gồm cả nấm độc và trường hợp chưa rõ khả năng ăn được; tuyệt đối không dùng để khuyến nghị hay quyết định ăn nấm.",
+  "target": {
+    "column": "class",
+    "mapping": {
+      "e": 0,
+      "p": 1
+    },
+    "positive_class": "p"
+  },
+  "excluded_columns": [
+    "class",
+    "row_id",
+    "split",
+    "fold"
+  ],
+  "renamed_columns": {
+    "bruises?": "bruises"
+  },
+  "scenarios": {
+    "T3": {
+      "status": "proposed_primary_pending_group_confirmation",
+      "n_features": 22,
+      "features": [
+        "cap-shape",
+        "cap-surface",
+        "cap-color",
+        "bruises",
+        "odor",
+        "gill-attachment",
+        "gill-spacing",
+        "gill-size",
+        "gill-color",
+        "stalk-shape",
+        "stalk-root",
+        "stalk-surface-above-ring",
+        "stalk-surface-below-ring",
+        "stalk-color-above-ring",
+        "stalk-color-below-ring",
+        "veil-type",
+        "veil-color",
+        "ring-number",
+        "ring-type",
+        "spore-print-color",
+        "population",
+        "habitat"
+      ]
+    },
+    "T2": {
+      "status": "early_without_spore_print_color",
+      "n_features": 21,
+      "features": [
+        "cap-shape",
+        "cap-surface",
+        "cap-color",
+        "bruises",
+        "odor",
+        "gill-attachment",
+        "gill-spacing",
+        "gill-size",
+        "gill-color",
+        "stalk-shape",
+        "stalk-root",
+        "stalk-surface-above-ring",
+        "stalk-surface-below-ring",
+        "stalk-color-above-ring",
+        "stalk-color-below-ring",
+        "veil-type",
+        "veil-color",
+        "ring-number",
+        "ring-type",
+        "population",
+        "habitat"
+      ]
+    }
+  },
+  "ablation_feature_sets": {
+    "T3_drop_odor": [
+      "cap-shape",
+      "cap-surface",
+      "cap-color",
+      "bruises",
+      "gill-attachment",
+      "gill-spacing",
+      "gill-size",
+      "gill-color",
+      "stalk-shape",
+      "stalk-root",
+      "stalk-surface-above-ring",
+      "stalk-surface-below-ring",
+      "stalk-color-above-ring",
+      "stalk-color-below-ring",
+      "veil-type",
+      "veil-color",
+      "ring-number",
+      "ring-type",
+      "spore-print-color",
+      "population",
+      "habitat"
+    ],
+    "T3_drop_cap": [
+      "bruises",
+      "odor",
+      "gill-attachment",
+      "gill-spacing",
+      "gill-size",
+      "gill-color",
+      "stalk-shape",
+      "stalk-root",
+      "stalk-surface-above-ring",
+      "stalk-surface-below-ring",
+      "stalk-color-above-ring",
+      "stalk-color-below-ring",
+      "veil-type",
+      "veil-color",
+      "ring-number",
+      "ring-type",
+      "spore-print-color",
+      "population",
+      "habitat"
+    ],
+    "T3_drop_stalk": [
+      "cap-shape",
+      "cap-surface",
+      "cap-color",
+      "bruises",
+      "odor",
+      "gill-attachment",
+      "gill-spacing",
+      "gill-size",
+      "gill-color",
+      "veil-type",
+      "veil-color",
+      "ring-number",
+      "ring-type",
+      "spore-print-color",
+      "population",
+      "habitat"
+    ]
+  },
+  "preprocessing_contract": {
+    "recommended_missing_strategy": "missing_label",
+    "supported_missing_strategies": [
+      "most_frequent",
+      "missing_label"
+    ],
+    "missing_category_label": "MISSING",
+    "encoder": "OneHotEncoder(handle_unknown='ignore', sparse_output=False)",
+    "status": "provisional_sv2_recommendation_pending_sv3_sv5_confirmation"
+  },
+  "validation_rules": {
+    "missing_value_markers": [
+      "?",
+      "",
+      "null",
+      "NaN"
+    ],
+    "missing_value_handling": "Ký hiệu '?' (đặc biệt tại stalk-root), chuỗi rỗng, None/NaN được chuẩn hóa thành np.nan và chuyển cho SimpleImputer trong pipeline ('most_frequent' hoặc 'MISSING').",
+    "missing_column_handling": "Thiếu bất kỳ cột bắt buộc nào của kịch bản đang dùng sẽ bị từ chối (is_valid=False) và KHÔNG tự bù cột giả.",
+    "forbidden_column_handling": "Các cột class, row_id, split, fold bị cấm đưa vào X; báo lỗi ở chế độ nghiêm ngặt hoặc cảnh báo và loại bỏ khỏi cleaned_df.",
+    "invalid_type_handling": "Mọi thuộc tính đầu vào phải là chuỗi (str) hoặc giá trị thiếu (None/NaN). Số (int/float), bool, list, dict sẽ bị báo lỗi kiểu dữ liệu.",
+    "unseen_valid_code_handling": "Mã có trong tài liệu UCI .names nhưng tần suất = 0 trên development (vd: stalk-root='u'/'z', veil-type='u', ring-type='c'/'s'/'z') được coi là hợp lệ về miền nhưng phát cảnh báo: OneHotEncoder(handle_unknown='ignore') mã hóa thành vector 0.",
+    "unknown_out_of_domain_code_handling": "Mã ngoài miền UCI (vd: odor='z', cap-color='neon') bị báo lỗi khi strict_unknown=True; khi strict_unknown=False sẽ phát cảnh báo và OneHotEncoder(handle_unknown='ignore') mã hóa cột đó thành vector toàn 0 mà không làm sập pipeline."
+  },
+  "features": {
+    "cap-shape": {
+      "name": "cap-shape",
+      "original_column": "cap-shape",
+      "meaning_vi": "Hình mũ",
+      "feature_group": "cap",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "b": "bell",
+        "c": "conical",
+        "x": "convex",
+        "f": "flat",
+        "k": "knobbed",
+        "s": "sunken"
+      },
+      "observed_codes_dev": [
+        "b",
+        "c",
+        "f",
+        "k",
+        "s",
+        "x"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "s": 27,
+        "c": 4
+      }
+    },
+    "cap-surface": {
+      "name": "cap-surface",
+      "original_column": "cap-surface",
+      "meaning_vi": "Bề mặt mũ",
+      "feature_group": "cap",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "f": "fibrous",
+        "g": "grooves",
+        "y": "scaly",
+        "s": "smooth"
+      },
+      "observed_codes_dev": [
+        "f",
+        "g",
+        "s",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "g": 3
+      }
+    },
+    "cap-color": {
+      "name": "cap-color",
+      "original_column": "cap-color",
+      "meaning_vi": "Màu mũ",
+      "feature_group": "cap",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "n": "brown",
+        "b": "buff",
+        "c": "cinnamon",
+        "g": "gray",
+        "r": "green",
+        "p": "pink",
+        "u": "purple",
+        "e": "red",
+        "w": "white",
+        "y": "yellow"
+      },
+      "observed_codes_dev": [
+        "b",
+        "c",
+        "e",
+        "g",
+        "n",
+        "p",
+        "r",
+        "u",
+        "w",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "c": 35,
+        "r": 15,
+        "u": 10
+      }
+    },
+    "bruises": {
+      "name": "bruises",
+      "original_column": "bruises?",
+      "meaning_vi": "Vết bầm",
+      "feature_group": "bruises",
+      "stage": "T2 – Ghi nhận bổ sung",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "t": "bruises",
+        "f": "no"
+      },
+      "observed_codes_dev": [
+        "f",
+        "t"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "odor": {
+      "name": "odor",
+      "original_column": "odor",
+      "meaning_vi": "Mùi",
+      "feature_group": "odor",
+      "stage": "T2 – Ghi nhận bổ sung",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "a": "almond",
+        "l": "anise",
+        "c": "creosote",
+        "y": "fishy",
+        "f": "foul",
+        "m": "musty",
+        "n": "none",
+        "p": "pungent",
+        "s": "spicy"
+      },
+      "observed_codes_dev": [
+        "a",
+        "c",
+        "f",
+        "l",
+        "m",
+        "n",
+        "p",
+        "s",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "m": 27
+      }
+    },
+    "gill-attachment": {
+      "name": "gill-attachment",
+      "original_column": "gill-attachment",
+      "meaning_vi": "Cách phiến gắn vào thân",
+      "feature_group": "gill",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "a": "attached",
+        "d": "descending",
+        "f": "free",
+        "n": "notched"
+      },
+      "observed_codes_dev": [
+        "a",
+        "f"
+      ],
+      "zero_frequency_codes_raw": [
+        "d",
+        "n"
+      ],
+      "zero_frequency_codes_dev": [
+        "d",
+        "n"
+      ],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "gill-spacing": {
+      "name": "gill-spacing",
+      "original_column": "gill-spacing",
+      "meaning_vi": "Khoảng cách phiến",
+      "feature_group": "gill",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "c": "close",
+        "w": "crowded",
+        "d": "distant"
+      },
+      "observed_codes_dev": [
+        "c",
+        "w"
+      ],
+      "zero_frequency_codes_raw": [
+        "d"
+      ],
+      "zero_frequency_codes_dev": [
+        "d"
+      ],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "gill-size": {
+      "name": "gill-size",
+      "original_column": "gill-size",
+      "meaning_vi": "Kích thước phiến",
+      "feature_group": "gill",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "b": "broad",
+        "n": "narrow"
+      },
+      "observed_codes_dev": [
+        "b",
+        "n"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "gill-color": {
+      "name": "gill-color",
+      "original_column": "gill-color",
+      "meaning_vi": "Màu phiến",
+      "feature_group": "gill",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "k": "black",
+        "n": "brown",
+        "b": "buff",
+        "h": "chocolate",
+        "g": "gray",
+        "r": "green",
+        "o": "orange",
+        "p": "pink",
+        "u": "purple",
+        "e": "red",
+        "w": "white",
+        "y": "yellow"
+      },
+      "observed_codes_dev": [
+        "b",
+        "e",
+        "g",
+        "h",
+        "k",
+        "n",
+        "o",
+        "p",
+        "r",
+        "u",
+        "w",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "o": 49,
+        "r": 21
+      }
+    },
+    "stalk-shape": {
+      "name": "stalk-shape",
+      "original_column": "stalk-shape",
+      "meaning_vi": "Hình thân",
+      "feature_group": "stalk",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "e": "enlarging",
+        "t": "tapering"
+      },
+      "observed_codes_dev": [
+        "e",
+        "t"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "stalk-root": {
+      "name": "stalk-root",
+      "original_column": "stalk-root",
+      "meaning_vi": "Gốc thân",
+      "feature_group": "stalk",
+      "stage": "T2 – Ghi nhận bổ sung",
+      "dtype": "string",
+      "expected_missing_in_uci": true,
+      "missing_markers": [
+        "?"
+      ],
+      "missing_count_dev": 1968,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "b": "bulbous",
+        "c": "club",
+        "u": "cup",
+        "e": "equal",
+        "z": "rhizomorphs",
+        "r": "rooted"
+      },
+      "observed_codes_dev": [
+        "b",
+        "c",
+        "e",
+        "r"
+      ],
+      "zero_frequency_codes_raw": [
+        "u",
+        "z"
+      ],
+      "zero_frequency_codes_dev": [
+        "u",
+        "z"
+      ],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "stalk-surface-above-ring": {
+      "name": "stalk-surface-above-ring",
+      "original_column": "stalk-surface-above-ring",
+      "meaning_vi": "Bề mặt thân trên vòng",
+      "feature_group": "stalk",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "f": "fibrous",
+        "y": "scaly",
+        "k": "silky",
+        "s": "smooth"
+      },
+      "observed_codes_dev": [
+        "f",
+        "k",
+        "s",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "y": 17
+      }
+    },
+    "stalk-surface-below-ring": {
+      "name": "stalk-surface-below-ring",
+      "original_column": "stalk-surface-below-ring",
+      "meaning_vi": "Bề mặt thân dưới vòng",
+      "feature_group": "stalk",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "f": "fibrous",
+        "y": "scaly",
+        "k": "silky",
+        "s": "smooth"
+      },
+      "observed_codes_dev": [
+        "f",
+        "k",
+        "s",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "stalk-color-above-ring": {
+      "name": "stalk-color-above-ring",
+      "original_column": "stalk-color-above-ring",
+      "meaning_vi": "Màu thân trên vòng",
+      "feature_group": "stalk",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "n": "brown",
+        "b": "buff",
+        "c": "cinnamon",
+        "g": "gray",
+        "o": "orange",
+        "p": "pink",
+        "e": "red",
+        "w": "white",
+        "y": "yellow"
+      },
+      "observed_codes_dev": [
+        "b",
+        "c",
+        "e",
+        "g",
+        "n",
+        "o",
+        "p",
+        "w",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "c": 27,
+        "y": 5
+      }
+    },
+    "stalk-color-below-ring": {
+      "name": "stalk-color-below-ring",
+      "original_column": "stalk-color-below-ring",
+      "meaning_vi": "Màu thân dưới vòng",
+      "feature_group": "stalk",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "n": "brown",
+        "b": "buff",
+        "c": "cinnamon",
+        "g": "gray",
+        "o": "orange",
+        "p": "pink",
+        "e": "red",
+        "w": "white",
+        "y": "yellow"
+      },
+      "observed_codes_dev": [
+        "b",
+        "c",
+        "e",
+        "g",
+        "n",
+        "o",
+        "p",
+        "w",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "c": 27,
+        "y": 19
+      }
+    },
+    "veil-type": {
+      "name": "veil-type",
+      "original_column": "veil-type",
+      "meaning_vi": "Kiểu màng",
+      "feature_group": "veil",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": true,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "p": "partial",
+        "u": "universal"
+      },
+      "observed_codes_dev": [
+        "p"
+      ],
+      "zero_frequency_codes_raw": [
+        "u"
+      ],
+      "zero_frequency_codes_dev": [
+        "u"
+      ],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "veil-color": {
+      "name": "veil-color",
+      "original_column": "veil-color",
+      "meaning_vi": "Màu màng",
+      "feature_group": "veil",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "n": "brown",
+        "o": "orange",
+        "w": "white",
+        "y": "yellow"
+      },
+      "observed_codes_dev": [
+        "n",
+        "o",
+        "w",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "y": 5
+      }
+    },
+    "ring-number": {
+      "name": "ring-number",
+      "original_column": "ring-number",
+      "meaning_vi": "Số vòng",
+      "feature_group": "ring",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "n": "none",
+        "o": "one",
+        "t": "two"
+      },
+      "observed_codes_dev": [
+        "n",
+        "o",
+        "t"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "n": 27
+      }
+    },
+    "ring-type": {
+      "name": "ring-type",
+      "original_column": "ring-type",
+      "meaning_vi": "Kiểu vòng",
+      "feature_group": "ring",
+      "stage": "T1 – Quan sát hình thái",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "c": "cobwebby",
+        "e": "evanescent",
+        "f": "flaring",
+        "l": "large",
+        "n": "none",
+        "p": "pendant",
+        "s": "sheathing",
+        "z": "zone"
+      },
+      "observed_codes_dev": [
+        "e",
+        "f",
+        "l",
+        "n",
+        "p"
+      ],
+      "zero_frequency_codes_raw": [
+        "c",
+        "s",
+        "z"
+      ],
+      "zero_frequency_codes_dev": [
+        "c",
+        "s",
+        "z"
+      ],
+      "rare_codes_dev_under_1pct": {
+        "f": 38,
+        "n": 27
+      }
+    },
+    "spore-print-color": {
+      "name": "spore-print-color",
+      "original_column": "spore-print-color",
+      "meaning_vi": "Màu dấu bào tử",
+      "feature_group": "spore",
+      "stage": "T3 – Có kết quả dấu bào tử",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": false,
+      "allowed_codes": {
+        "k": "black",
+        "n": "brown",
+        "b": "buff",
+        "h": "chocolate",
+        "r": "green",
+        "o": "orange",
+        "u": "purple",
+        "w": "white",
+        "y": "yellow"
+      },
+      "observed_codes_dev": [
+        "b",
+        "h",
+        "k",
+        "n",
+        "o",
+        "r",
+        "u",
+        "w",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {
+        "r": 61,
+        "y": 38,
+        "o": 37,
+        "b": 36,
+        "u": 34
+      }
+    },
+    "population": {
+      "name": "population",
+      "original_column": "population",
+      "meaning_vi": "Kiểu mọc theo cụm",
+      "feature_group": "context",
+      "stage": "T0 – Ngữ cảnh tại nơi mọc",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "a": "abundant",
+        "c": "clustered",
+        "n": "numerous",
+        "s": "scattered",
+        "v": "several",
+        "y": "solitary"
+      },
+      "observed_codes_dev": [
+        "a",
+        "c",
+        "n",
+        "s",
+        "v",
+        "y"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {}
+    },
+    "habitat": {
+      "name": "habitat",
+      "original_column": "habitat",
+      "meaning_vi": "Sinh cảnh",
+      "feature_group": "context",
+      "stage": "T0 – Ngữ cảnh tại nơi mọc",
+      "dtype": "string",
+      "expected_missing_in_uci": false,
+      "missing_markers": [],
+      "missing_count_dev": 0,
+      "constant_in_development": false,
+      "include_in_main_T3": true,
+      "include_in_early_T2": true,
+      "allowed_codes": {
+        "g": "grasses",
+        "l": "leaves",
+        "m": "meadows",
+        "p": "paths",
+        "u": "urban",
+        "w": "waste",
+        "d": "woods"
+      },
+      "observed_codes_dev": [
+        "d",
+        "g",
+        "l",
+        "m",
+        "p",
+        "u",
+        "w"
+      ],
+      "zero_frequency_codes_raw": [],
+      "zero_frequency_codes_dev": [],
+      "rare_codes_dev_under_1pct": {}
+    }
+  }
+}
