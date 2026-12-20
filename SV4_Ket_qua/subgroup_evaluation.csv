@@ -1,0 +1,449 @@
+﻿feature_set,model,variant,subgroup_col,subgroup_val,n_samples,n_p,n_e,TN,FP,FN,TP,recall_p,recall_p_display,mean_cost
+T3_full,DummyClassifier,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DummyClassifier,default,odor,c,154,154,0,0,0,154,0,0.0,0.000000,10.0
+T3_full,DummyClassifier,default,odor,f,1754,1754,0,0,0,1754,0,0.0,0.000000,10.0
+T3_full,DummyClassifier,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DummyClassifier,default,odor,m,27,27,0,0,0,27,0,0.0,0.000000,10.0
+T3_full,DummyClassifier,default,odor,n,2826,97,2729,2729,0,97,0,0.0,0.000000,0.343241330502477
+T3_full,DummyClassifier,default,odor,p,194,194,0,0,0,194,0,0.0,0.000000,10.0
+T3_full,DummyClassifier,default,odor,s,450,450,0,0,0,450,0,0.0,0.000000,10.0
+T3_full,DummyClassifier,default,odor,y,457,457,0,0,0,457,0,0.0,0.000000,10.0
+T3_full,DummyClassifier,default,cap-color,b,133,95,38,38,0,95,0,0.0,0.000000,7.142857142857143
+T3_full,DummyClassifier,default,cap-color,c,35,8,27,27,0,8,0,0.0,0.000000,2.2857142857142856
+T3_full,DummyClassifier,default,cap-color,e,1180,690,490,490,0,690,0,0.0,0.000000,5.8474576271186445
+T3_full,DummyClassifier,default,cap-color,g,1501,664,837,837,0,664,0,0.0,0.000000,4.4237175216522315
+T3_full,DummyClassifier,default,cap-color,n,1812,801,1011,1011,0,801,0,0.0,0.000000,4.420529801324503
+T3_full,DummyClassifier,default,cap-color,p,119,72,47,47,0,72,0,0.0,0.000000,6.050420168067227
+T3_full,DummyClassifier,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DummyClassifier,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DummyClassifier,default,cap-color,w,825,261,564,564,0,261,0,0.0,0.000000,3.1636363636363636
+T3_full,DummyClassifier,default,cap-color,y,869,542,327,327,0,542,0,0.0,0.000000,6.237054085155351
+T3_full,DummyClassifier,default,habitat,d,2530,1028,1502,1502,0,1028,0,0.0,0.000000,4.063241106719367
+T3_full,DummyClassifier,default,habitat,g,1729,599,1130,1130,0,599,0,0.0,0.000000,3.4644303065355695
+T3_full,DummyClassifier,default,habitat,l,660,473,187,187,0,473,0,0.0,0.000000,7.166666666666667
+T3_full,DummyClassifier,default,habitat,m,231,30,201,201,0,30,0,0.0,0.000000,1.2987012987012987
+T3_full,DummyClassifier,default,habitat,p,891,782,109,109,0,782,0,0.0,0.000000,8.77665544332211
+T3_full,DummyClassifier,default,habitat,u,301,221,80,80,0,221,0,0.0,0.000000,7.342192691029901
+T3_full,DummyClassifier,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DummyClassifier,default,stalk_root_status,missing (?),1968,1393,575,575,0,1393,0,0.0,0.000000,7.078252032520325
+T3_full,DummyClassifier,default,stalk_root_status,present,4531,1740,2791,2791,0,1740,0,0.0,0.000000,3.840211873758552
+T3_full,LogisticRegression,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,default,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,default,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,odor,n,2826,97,2729,2729,0,4,93,0.9587628865979382,0.958763,0.014154281670205236
+T3_full,LogisticRegression,default,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,default,cap-color,w,825,261,564,564,0,4,257,0.9846743295019157,0.984674,0.048484848484848485
+T3_full,LogisticRegression,default,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,habitat,l,660,473,187,187,0,4,469,0.9915433403805497,0.991543,0.06060606060606061
+T3_full,LogisticRegression,default,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,default,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T3_full,LogisticRegression,default,stalk_root_status,present,4531,1740,2791,2791,0,4,1736,0.9977011494252873,0.997701,0.008828073273008165
+T3_full,LogisticRegression,balanced,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,balanced,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,balanced,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,odor,n,2826,97,2729,2729,0,4,93,0.9587628865979382,0.958763,0.014154281670205236
+T3_full,LogisticRegression,balanced,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,balanced,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,balanced,cap-color,w,825,261,564,564,0,4,257,0.9846743295019157,0.984674,0.048484848484848485
+T3_full,LogisticRegression,balanced,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,habitat,l,660,473,187,187,0,4,469,0.9915433403805497,0.991543,0.06060606060606061
+T3_full,LogisticRegression,balanced,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,LogisticRegression,balanced,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T3_full,LogisticRegression,balanced,stalk_root_status,present,4531,1740,2791,2791,0,4,1736,0.9977011494252873,0.997701,0.008828073273008165
+T3_full,DecisionTree,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,default,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T3_full,DecisionTree,default,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T3_full,DecisionTree,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,default,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T3_full,DecisionTree,default,odor,n,2826,97,2729,2729,0,2,95,0.979381443298969,0.979381,0.007077140835102618
+T3_full,DecisionTree,default,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T3_full,DecisionTree,default,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T3_full,DecisionTree,default,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T3_full,DecisionTree,default,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T3_full,DecisionTree,default,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T3_full,DecisionTree,default,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T3_full,DecisionTree,default,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T3_full,DecisionTree,default,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T3_full,DecisionTree,default,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T3_full,DecisionTree,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,default,cap-color,w,825,261,564,564,0,2,259,0.9923371647509579,0.992337,0.024242424242424242
+T3_full,DecisionTree,default,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T3_full,DecisionTree,default,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T3_full,DecisionTree,default,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T3_full,DecisionTree,default,habitat,l,660,473,187,187,0,2,471,0.9957716701902748,0.995772,0.030303030303030304
+T3_full,DecisionTree,default,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T3_full,DecisionTree,default,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T3_full,DecisionTree,default,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T3_full,DecisionTree,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,default,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T3_full,DecisionTree,default,stalk_root_status,present,4531,1740,2791,2791,0,2,1738,0.9988505747126437,0.998851,0.004414036636504083
+T3_full,DecisionTree,balanced,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,balanced,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,balanced,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,odor,n,2826,97,2729,2729,0,2,95,0.979381443298969,0.979381,0.007077140835102618
+T3_full,DecisionTree,balanced,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,balanced,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,balanced,cap-color,w,825,261,564,564,0,2,259,0.9923371647509579,0.992337,0.024242424242424242
+T3_full,DecisionTree,balanced,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,habitat,l,660,473,187,187,0,2,471,0.9957716701902748,0.995772,0.030303030303030304
+T3_full,DecisionTree,balanced,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,DecisionTree,balanced,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T3_full,DecisionTree,balanced,stalk_root_status,present,4531,1740,2791,2791,0,2,1738,0.9988505747126437,0.998851,0.004414036636504083
+T3_full,RandomForest,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,default,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T3_full,RandomForest,default,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T3_full,RandomForest,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,default,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T3_full,RandomForest,default,odor,n,2826,97,2729,2729,0,0,97,1.0,1.000000,0.0
+T3_full,RandomForest,default,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T3_full,RandomForest,default,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T3_full,RandomForest,default,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T3_full,RandomForest,default,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T3_full,RandomForest,default,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T3_full,RandomForest,default,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T3_full,RandomForest,default,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T3_full,RandomForest,default,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T3_full,RandomForest,default,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T3_full,RandomForest,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,default,cap-color,w,825,261,564,564,0,0,261,1.0,1.000000,0.0
+T3_full,RandomForest,default,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T3_full,RandomForest,default,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T3_full,RandomForest,default,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T3_full,RandomForest,default,habitat,l,660,473,187,187,0,0,473,1.0,1.000000,0.0
+T3_full,RandomForest,default,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T3_full,RandomForest,default,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T3_full,RandomForest,default,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T3_full,RandomForest,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,default,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T3_full,RandomForest,default,stalk_root_status,present,4531,1740,2791,2791,0,0,1740,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,balanced,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,balanced,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,odor,n,2826,97,2729,2729,0,0,97,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,balanced,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,balanced,cap-color,w,825,261,564,564,0,0,261,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,habitat,l,660,473,187,187,0,0,473,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,RandomForest,balanced,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T3_full,RandomForest,balanced,stalk_root_status,present,4531,1740,2791,2791,0,0,1740,1.0,1.000000,0.0
+T3_full,BernoulliNB,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,BernoulliNB,default,odor,c,154,154,0,0,0,84,70,0.45454545454545453,0.454545,5.454545454545454
+T3_full,BernoulliNB,default,odor,f,1754,1754,0,0,0,8,1746,0.9954389965792474,0.995439,0.04561003420752566
+T3_full,BernoulliNB,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,BernoulliNB,default,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T3_full,BernoulliNB,default,odor,n,2826,97,2729,2686,43,69,28,0.28865979381443296,0.288660,0.25937721160651095
+T3_full,BernoulliNB,default,odor,p,194,194,0,0,0,181,13,0.06701030927835051,0.067010,9.329896907216495
+T3_full,BernoulliNB,default,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T3_full,BernoulliNB,default,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T3_full,BernoulliNB,default,cap-color,b,133,95,38,38,0,19,76,0.8,0.800000,1.4285714285714286
+T3_full,BernoulliNB,default,cap-color,c,35,8,27,15,12,0,8,1.0,1.000000,0.34285714285714286
+T3_full,BernoulliNB,default,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T3_full,BernoulliNB,default,cap-color,g,1501,664,837,837,0,34,630,0.9487951807228916,0.948795,0.22651565622918055
+T3_full,BernoulliNB,default,cap-color,n,1812,801,1011,992,19,83,718,0.8963795255930087,0.896380,0.4685430463576159
+T3_full,BernoulliNB,default,cap-color,p,119,72,47,47,0,45,27,0.375,0.375000,3.7815126050420167
+T3_full,BernoulliNB,default,cap-color,r,15,0,15,11,4,0,0,,Không xác định (n_p = 0),0.26666666666666666
+T3_full,BernoulliNB,default,cap-color,u,10,0,10,9,1,0,0,,Không xác định (n_p = 0),0.1
+T3_full,BernoulliNB,default,cap-color,w,825,261,564,557,7,158,103,0.3946360153256705,0.394636,1.9236363636363636
+T3_full,BernoulliNB,default,cap-color,y,869,542,327,327,0,3,539,0.9944649446494465,0.994465,0.03452243958573072
+T3_full,BernoulliNB,default,habitat,d,2530,1028,1502,1490,12,84,944,0.9182879377431906,0.918288,0.3367588932806324
+T3_full,BernoulliNB,default,habitat,g,1729,599,1130,1130,0,130,469,0.7829716193656093,0.782972,0.7518796992481203
+T3_full,BernoulliNB,default,habitat,l,660,473,187,158,29,8,465,0.9830866807610994,0.983087,0.16515151515151516
+T3_full,BernoulliNB,default,habitat,m,231,30,201,201,0,30,0,0.0,0.000000,1.2987012987012987
+T3_full,BernoulliNB,default,habitat,p,891,782,109,107,2,0,782,1.0,1.000000,0.002244668911335578
+T3_full,BernoulliNB,default,habitat,u,301,221,80,80,0,90,131,0.5927601809954751,0.592760,2.990033222591362
+T3_full,BernoulliNB,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T3_full,BernoulliNB,default,stalk_root_status,missing (?),1968,1393,575,563,12,0,1393,1.0,1.000000,0.006097560975609756
+T3_full,BernoulliNB,default,stalk_root_status,present,4531,1740,2791,2760,31,342,1398,0.803448275862069,0.803448,0.7616420216287795
+T2_early,DummyClassifier,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DummyClassifier,default,odor,c,154,154,0,0,0,154,0,0.0,0.000000,10.0
+T2_early,DummyClassifier,default,odor,f,1754,1754,0,0,0,1754,0,0.0,0.000000,10.0
+T2_early,DummyClassifier,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DummyClassifier,default,odor,m,27,27,0,0,0,27,0,0.0,0.000000,10.0
+T2_early,DummyClassifier,default,odor,n,2826,97,2729,2729,0,97,0,0.0,0.000000,0.343241330502477
+T2_early,DummyClassifier,default,odor,p,194,194,0,0,0,194,0,0.0,0.000000,10.0
+T2_early,DummyClassifier,default,odor,s,450,450,0,0,0,450,0,0.0,0.000000,10.0
+T2_early,DummyClassifier,default,odor,y,457,457,0,0,0,457,0,0.0,0.000000,10.0
+T2_early,DummyClassifier,default,cap-color,b,133,95,38,38,0,95,0,0.0,0.000000,7.142857142857143
+T2_early,DummyClassifier,default,cap-color,c,35,8,27,27,0,8,0,0.0,0.000000,2.2857142857142856
+T2_early,DummyClassifier,default,cap-color,e,1180,690,490,490,0,690,0,0.0,0.000000,5.8474576271186445
+T2_early,DummyClassifier,default,cap-color,g,1501,664,837,837,0,664,0,0.0,0.000000,4.4237175216522315
+T2_early,DummyClassifier,default,cap-color,n,1812,801,1011,1011,0,801,0,0.0,0.000000,4.420529801324503
+T2_early,DummyClassifier,default,cap-color,p,119,72,47,47,0,72,0,0.0,0.000000,6.050420168067227
+T2_early,DummyClassifier,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DummyClassifier,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DummyClassifier,default,cap-color,w,825,261,564,564,0,261,0,0.0,0.000000,3.1636363636363636
+T2_early,DummyClassifier,default,cap-color,y,869,542,327,327,0,542,0,0.0,0.000000,6.237054085155351
+T2_early,DummyClassifier,default,habitat,d,2530,1028,1502,1502,0,1028,0,0.0,0.000000,4.063241106719367
+T2_early,DummyClassifier,default,habitat,g,1729,599,1130,1130,0,599,0,0.0,0.000000,3.4644303065355695
+T2_early,DummyClassifier,default,habitat,l,660,473,187,187,0,473,0,0.0,0.000000,7.166666666666667
+T2_early,DummyClassifier,default,habitat,m,231,30,201,201,0,30,0,0.0,0.000000,1.2987012987012987
+T2_early,DummyClassifier,default,habitat,p,891,782,109,109,0,782,0,0.0,0.000000,8.77665544332211
+T2_early,DummyClassifier,default,habitat,u,301,221,80,80,0,221,0,0.0,0.000000,7.342192691029901
+T2_early,DummyClassifier,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DummyClassifier,default,stalk_root_status,missing (?),1968,1393,575,575,0,1393,0,0.0,0.000000,7.078252032520325
+T2_early,DummyClassifier,default,stalk_root_status,present,4531,1740,2791,2791,0,1740,0,0.0,0.000000,3.840211873758552
+T2_early,LogisticRegression,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,default,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,default,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,odor,n,2826,97,2729,2729,0,6,91,0.9381443298969072,0.938144,0.021231422505307854
+T2_early,LogisticRegression,default,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,default,cap-color,w,825,261,564,564,0,4,257,0.9846743295019157,0.984674,0.048484848484848485
+T2_early,LogisticRegression,default,cap-color,y,869,542,327,327,0,2,540,0.996309963099631,0.996310,0.023014959723820484
+T2_early,LogisticRegression,default,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,habitat,l,660,473,187,187,0,6,467,0.9873150105708245,0.987315,0.09090909090909091
+T2_early,LogisticRegression,default,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,default,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T2_early,LogisticRegression,default,stalk_root_status,present,4531,1740,2791,2791,0,6,1734,0.996551724137931,0.996552,0.013242109909512249
+T2_early,LogisticRegression,balanced,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,balanced,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,balanced,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,odor,n,2826,97,2729,2729,0,6,91,0.9381443298969072,0.938144,0.021231422505307854
+T2_early,LogisticRegression,balanced,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,balanced,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,balanced,cap-color,w,825,261,564,564,0,4,257,0.9846743295019157,0.984674,0.048484848484848485
+T2_early,LogisticRegression,balanced,cap-color,y,869,542,327,327,0,2,540,0.996309963099631,0.996310,0.023014959723820484
+T2_early,LogisticRegression,balanced,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,habitat,l,660,473,187,187,0,6,467,0.9873150105708245,0.987315,0.09090909090909091
+T2_early,LogisticRegression,balanced,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,LogisticRegression,balanced,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T2_early,LogisticRegression,balanced,stalk_root_status,present,4531,1740,2791,2791,0,6,1734,0.996551724137931,0.996552,0.013242109909512249
+T2_early,DecisionTree,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,default,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T2_early,DecisionTree,default,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T2_early,DecisionTree,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,default,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T2_early,DecisionTree,default,odor,n,2826,97,2729,2729,0,5,92,0.9484536082474226,0.948454,0.017692852087756547
+T2_early,DecisionTree,default,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T2_early,DecisionTree,default,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T2_early,DecisionTree,default,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T2_early,DecisionTree,default,cap-color,b,133,95,38,38,0,3,92,0.968421052631579,0.968421,0.22556390977443608
+T2_early,DecisionTree,default,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T2_early,DecisionTree,default,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T2_early,DecisionTree,default,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T2_early,DecisionTree,default,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T2_early,DecisionTree,default,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T2_early,DecisionTree,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,default,cap-color,w,825,261,564,564,0,2,259,0.9923371647509579,0.992337,0.024242424242424242
+T2_early,DecisionTree,default,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T2_early,DecisionTree,default,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T2_early,DecisionTree,default,habitat,g,1729,599,1130,1130,0,3,596,0.994991652754591,0.994992,0.01735106998264893
+T2_early,DecisionTree,default,habitat,l,660,473,187,187,0,2,471,0.9957716701902748,0.995772,0.030303030303030304
+T2_early,DecisionTree,default,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T2_early,DecisionTree,default,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T2_early,DecisionTree,default,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T2_early,DecisionTree,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,default,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T2_early,DecisionTree,default,stalk_root_status,present,4531,1740,2791,2791,0,5,1735,0.9971264367816092,0.997126,0.011035091591260208
+T2_early,DecisionTree,balanced,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,balanced,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,balanced,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,odor,n,2826,97,2729,2729,0,5,92,0.9484536082474226,0.948454,0.017692852087756547
+T2_early,DecisionTree,balanced,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,cap-color,b,133,95,38,38,0,3,92,0.968421052631579,0.968421,0.22556390977443608
+T2_early,DecisionTree,balanced,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,balanced,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,balanced,cap-color,w,825,261,564,564,0,2,259,0.9923371647509579,0.992337,0.024242424242424242
+T2_early,DecisionTree,balanced,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,habitat,g,1729,599,1130,1130,0,3,596,0.994991652754591,0.994992,0.01735106998264893
+T2_early,DecisionTree,balanced,habitat,l,660,473,187,187,0,2,471,0.9957716701902748,0.995772,0.030303030303030304
+T2_early,DecisionTree,balanced,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,DecisionTree,balanced,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T2_early,DecisionTree,balanced,stalk_root_status,present,4531,1740,2791,2791,0,5,1735,0.9971264367816092,0.997126,0.011035091591260208
+T2_early,RandomForest,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,default,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T2_early,RandomForest,default,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T2_early,RandomForest,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,default,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T2_early,RandomForest,default,odor,n,2826,97,2729,2729,0,0,97,1.0,1.000000,0.0
+T2_early,RandomForest,default,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T2_early,RandomForest,default,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T2_early,RandomForest,default,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T2_early,RandomForest,default,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T2_early,RandomForest,default,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T2_early,RandomForest,default,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T2_early,RandomForest,default,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T2_early,RandomForest,default,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T2_early,RandomForest,default,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T2_early,RandomForest,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,default,cap-color,w,825,261,564,564,0,0,261,1.0,1.000000,0.0
+T2_early,RandomForest,default,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T2_early,RandomForest,default,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T2_early,RandomForest,default,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T2_early,RandomForest,default,habitat,l,660,473,187,187,0,0,473,1.0,1.000000,0.0
+T2_early,RandomForest,default,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T2_early,RandomForest,default,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T2_early,RandomForest,default,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T2_early,RandomForest,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,default,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T2_early,RandomForest,default,stalk_root_status,present,4531,1740,2791,2791,0,0,1740,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,balanced,odor,c,154,154,0,0,0,0,154,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,odor,f,1754,1754,0,0,0,0,1754,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,balanced,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,odor,n,2826,97,2729,2729,0,0,97,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,odor,p,194,194,0,0,0,0,194,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,cap-color,b,133,95,38,38,0,0,95,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,cap-color,c,35,8,27,27,0,0,8,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,cap-color,g,1501,664,837,837,0,0,664,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,cap-color,n,1812,801,1011,1011,0,0,801,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,cap-color,p,119,72,47,47,0,0,72,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,balanced,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,balanced,cap-color,w,825,261,564,564,0,0,261,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,cap-color,y,869,542,327,327,0,0,542,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,habitat,d,2530,1028,1502,1502,0,0,1028,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,habitat,g,1729,599,1130,1130,0,0,599,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,habitat,l,660,473,187,187,0,0,473,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,habitat,m,231,30,201,201,0,0,30,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,habitat,u,301,221,80,80,0,0,221,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,RandomForest,balanced,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T2_early,RandomForest,balanced,stalk_root_status,present,4531,1740,2791,2791,0,0,1740,1.0,1.000000,0.0
+T2_early,BernoulliNB,default,odor,a,318,0,318,318,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,BernoulliNB,default,odor,c,154,154,0,0,0,51,103,0.6688311688311688,0.668831,3.311688311688312
+T2_early,BernoulliNB,default,odor,f,1754,1754,0,0,0,113,1641,0.93557582668187,0.935576,0.6442417331812998
+T2_early,BernoulliNB,default,odor,l,319,0,319,319,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,BernoulliNB,default,odor,m,27,27,0,0,0,0,27,1.0,1.000000,0.0
+T2_early,BernoulliNB,default,odor,n,2826,97,2729,2715,14,70,27,0.27835051546391754,0.278351,0.2526539278131635
+T2_early,BernoulliNB,default,odor,p,194,194,0,0,0,131,63,0.3247422680412371,0.324742,6.752577319587629
+T2_early,BernoulliNB,default,odor,s,450,450,0,0,0,0,450,1.0,1.000000,0.0
+T2_early,BernoulliNB,default,odor,y,457,457,0,0,0,0,457,1.0,1.000000,0.0
+T2_early,BernoulliNB,default,cap-color,b,133,95,38,38,0,43,52,0.5473684210526316,0.547368,3.2330827067669174
+T2_early,BernoulliNB,default,cap-color,c,35,8,27,23,4,0,8,1.0,1.000000,0.11428571428571428
+T2_early,BernoulliNB,default,cap-color,e,1180,690,490,490,0,0,690,1.0,1.000000,0.0
+T2_early,BernoulliNB,default,cap-color,g,1501,664,837,837,0,57,607,0.9141566265060241,0.914157,0.379746835443038
+T2_early,BernoulliNB,default,cap-color,n,1812,801,1011,1001,10,57,744,0.9288389513108615,0.928839,0.3200883002207506
+T2_early,BernoulliNB,default,cap-color,p,119,72,47,47,0,36,36,0.5,0.500000,3.0252100840336134
+T2_early,BernoulliNB,default,cap-color,r,15,0,15,15,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,BernoulliNB,default,cap-color,u,10,0,10,10,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,BernoulliNB,default,cap-color,w,825,261,564,564,0,168,93,0.3563218390804598,0.356322,2.036363636363636
+T2_early,BernoulliNB,default,cap-color,y,869,542,327,327,0,4,538,0.992619926199262,0.992620,0.04602991944764097
+T2_early,BernoulliNB,default,habitat,d,2530,1028,1502,1502,0,51,977,0.9503891050583657,0.950389,0.2015810276679842
+T2_early,BernoulliNB,default,habitat,g,1729,599,1130,1130,0,189,410,0.6844741235392321,0.684474,1.0931174089068827
+T2_early,BernoulliNB,default,habitat,l,660,473,187,173,14,9,464,0.9809725158562368,0.980973,0.15757575757575756
+T2_early,BernoulliNB,default,habitat,m,231,30,201,201,0,30,0,0.0,0.000000,1.2987012987012987
+T2_early,BernoulliNB,default,habitat,p,891,782,109,109,0,0,782,1.0,1.000000,0.0
+T2_early,BernoulliNB,default,habitat,u,301,221,80,80,0,86,135,0.6108597285067874,0.610860,2.857142857142857
+T2_early,BernoulliNB,default,habitat,w,157,0,157,157,0,0,0,,Không xác định (n_p = 0),0.0
+T2_early,BernoulliNB,default,stalk_root_status,missing (?),1968,1393,575,575,0,0,1393,1.0,1.000000,0.0
+T2_early,BernoulliNB,default,stalk_root_status,present,4531,1740,2791,2777,14,365,1375,0.7902298850574713,0.790230,0.808651511807548

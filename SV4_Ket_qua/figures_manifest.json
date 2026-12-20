@@ -1,0 +1,81 @@
+{
+  "confusion_matrices_T3.png": {
+    "type": "confusion_matrix",
+    "feature_sets": [
+      "T3_full"
+    ],
+    "models": [
+      "RandomForest__balanced",
+      "DecisionTree__balanced",
+      "LogisticRegression__balanced",
+      "BernoulliNB__default",
+      "DummyClassifier__default",
+      "AlwaysPBaseline__always_p"
+    ]
+  },
+  "confusion_matrices_T2.png": {
+    "type": "confusion_matrix",
+    "feature_sets": [
+      "T2_early"
+    ],
+    "models": [
+      "RandomForest__balanced",
+      "DecisionTree__balanced",
+      "LogisticRegression__balanced",
+      "BernoulliNB__default",
+      "DummyClassifier__default",
+      "AlwaysPBaseline__always_p"
+    ]
+  },
+  "roc_pr_curves.png": {
+    "type": "roc_pr_overlay",
+    "feature_sets": [
+      "T3_full",
+      "T2_early"
+    ],
+    "models": [
+      "RandomForest__balanced",
+      "DecisionTree__balanced",
+      "LogisticRegression__balanced",
+      "BernoulliNB__default",
+      "DummyClassifier__default",
+      "AlwaysPBaseline__always_p"
+    ]
+  },
+  "calibration_plot.png": {
+    "type": "calibration_reliability",
+    "feature_sets": [
+      "T3_full",
+      "T2_early"
+    ],
+    "models": [
+      "RandomForest__balanced",
+      "DecisionTree__balanced",
+      "LogisticRegression__balanced",
+      "BernoulliNB__default"
+    ]
+  },
+  "subgroup_evaluation.png": {
+    "type": "subgroup_fn",
+    "feature_sets": [
+      "T3_full",
+      "T2_early"
+    ],
+    "models": [
+      "BernoulliNB__default",
+      "LogisticRegression__balanced"
+    ]
+  },
+  "threshold_cost_curve.png": {
+    "type": "threshold_cost",
+    "feature_sets": [
+      "T3_full",
+      "T2_early"
+    ],
+    "models": [
+      "LogisticRegression__balanced",
+      "RandomForest__balanced",
+      "BernoulliNB__default"
+    ]
+  }
+}

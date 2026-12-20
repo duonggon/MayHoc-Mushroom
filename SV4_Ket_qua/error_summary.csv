@@ -1,0 +1,15 @@
+﻿feature_set,model,variant,total_errors,FN,FP,FN_odor_n,FN_spore_r_or_w,FN_odor_n_and_spore_rw,share_FN_odor_n_and_spore_rw,"FN_odor_foul_type_(p,c,f,y,s,m)",FN_stalk_missing,FN_score_median,FP_odor_n,top_FN_odor,top_FN_spore,top_FP_spore
+T2_early,BernoulliNB,default,379,365,14,70,70,70,0.1917808219178082,295,0,0.10488701719812522,14,"{""p"": 131, ""f"": 113, ""n"": 70, ""c"": 51}","{""h"": 113, ""n"": 95, ""k"": 87, ""r"": 61}","{""w"": 14}"
+T2_early,DecisionTree,balanced,5,5,0,5,5,5,1.0,0,0,0.0,0,"{""n"": 5}","{""r"": 3, ""w"": 2}",{}
+T2_early,DecisionTree,default,5,5,0,5,5,5,1.0,0,0,0.0,0,"{""n"": 5}","{""r"": 3, ""w"": 2}",{}
+T2_early,LogisticRegression,balanced,6,6,0,6,6,6,1.0,0,0,0.137899286593215,0,"{""n"": 6}","{""w"": 6}",{}
+T2_early,LogisticRegression,default,6,6,0,6,6,6,1.0,0,0,0.172389307425794,0,"{""n"": 6}","{""w"": 6}",{}
+T2_early,RandomForest,balanced,0,0,0,0,0,0,,0,0,,0,{},{},{}
+T2_early,RandomForest,default,0,0,0,0,0,0,,0,0,,0,{},{},{}
+T3_full,BernoulliNB,default,385,342,43,69,69,69,0.20175438596491227,273,0,0.021814201230956162,43,"{""p"": 181, ""c"": 84, ""n"": 69, ""f"": 8}","{""n"": 140, ""k"": 125, ""r"": 61, ""w"": 8}","{""w"": 31, ""h"": 12}"
+T3_full,DecisionTree,balanced,2,2,0,2,2,2,1.0,0,0,0.0,0,"{""n"": 2}","{""w"": 2}",{}
+T3_full,DecisionTree,default,2,2,0,2,2,2,1.0,0,0,0.0,0,"{""n"": 2}","{""w"": 2}",{}
+T3_full,LogisticRegression,balanced,4,4,0,4,4,4,1.0,0,0,0.15992402522376384,0,"{""n"": 4}","{""w"": 4}",{}
+T3_full,LogisticRegression,default,4,4,0,4,4,4,1.0,0,0,0.15566111496577703,0,"{""n"": 4}","{""w"": 4}",{}
+T3_full,RandomForest,balanced,0,0,0,0,0,0,,0,0,,0,{},{},{}
+T3_full,RandomForest,default,0,0,0,0,0,0,,0,0,,0,{},{},{}

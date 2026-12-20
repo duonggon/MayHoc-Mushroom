@@ -1,0 +1,133 @@
+{
+  "n_development": 6499,
+  "n_test_locked": 1625,
+  "n_predictions_sv3": 103984,
+  "raw_sha256_verified": true,
+  "manifest_sha256_verified": true,
+  "cost_formula": "(10 * FN + FP) / N",
+  "top_T3_models": [
+    {
+      "config_id": "RandomForest__balanced",
+      "f2_p_oof": 1.0,
+      "FN_oof": 0,
+      "FP_oof": 0,
+      "brier_oof": 0.0001266194799199877,
+      "mean_cost_oof": 0.0
+    },
+    {
+      "config_id": "RandomForest__default",
+      "f2_p_oof": 1.0,
+      "FN_oof": 0,
+      "FP_oof": 0,
+      "brier_oof": 0.00013580550853977536,
+      "mean_cost_oof": 0.0
+    },
+    {
+      "config_id": "DecisionTree__default",
+      "f2_p_oof": 0.9994892421630595,
+      "FN_oof": 2,
+      "FP_oof": 0,
+      "brier_oof": 0.00030773965225419295,
+      "mean_cost_oof": 0.0030773965225419295
+    },
+    {
+      "config_id": "DecisionTree__balanced",
+      "f2_p_oof": 0.9994892421630595,
+      "FN_oof": 2,
+      "FP_oof": 0,
+      "brier_oof": 0.00030773965225419295,
+      "mean_cost_oof": 0.0030773965225419295
+    }
+  ],
+  "top_T2_models": [
+    {
+      "config_id": "RandomForest__default",
+      "f2_p_oof": 1.0,
+      "FN_oof": 0,
+      "FP_oof": 0,
+      "brier_oof": 0.0001473457454993076,
+      "mean_cost_oof": 0.0
+    },
+    {
+      "config_id": "RandomForest__balanced",
+      "f2_p_oof": 1.0,
+      "FN_oof": 0,
+      "FP_oof": 0,
+      "brier_oof": 0.0001580089244499154,
+      "mean_cost_oof": 0.0
+    },
+    {
+      "config_id": "DecisionTree__default",
+      "f2_p_oof": 0.9987228607918263,
+      "FN_oof": 5,
+      "FP_oof": 0,
+      "brier_oof": 0.0007693491306354824,
+      "mean_cost_oof": 0.007693491306354824
+    },
+    {
+      "config_id": "DecisionTree__balanced",
+      "f2_p_oof": 0.9987228607918263,
+      "FN_oof": 5,
+      "FP_oof": 0,
+      "brier_oof": 0.0007693491306354824,
+      "mean_cost_oof": 0.007693491306354824
+    }
+  ],
+  "audit_note": [
+    {
+      "Unnamed: 0": "T3 độc lập",
+      "F2": 1.0,
+      "std": 0.0,
+      "TN": 3366.0,
+      "FP": 0.0,
+      "FN": 0.0,
+      "TP": 3133.0,
+      "AUC": 1.0,
+      "BA": 1.0
+    },
+    {
+      "Unnamed: 0": "Bỏ odor",
+      "F2": 1.0,
+      "std": 0.0,
+      "TN": 3366.0,
+      "FP": 0.0,
+      "FN": 0.0,
+      "TP": 3133.0,
+      "AUC": 0.9999999999999999,
+      "BA": 1.0
+    },
+    {
+      "Unnamed: 0": "Đảo nhãn ngẫu nhiên",
+      "F2": 0.4686781231520093,
+      "std": 0.009342476794409601,
+      "TN": 1789.0,
+      "FP": 1577.0,
+      "FN": 1674.0,
+      "TP": 1459.0,
+      "AUC": 0.5045723944918477,
+      "BA": 0.49858961178219174
+    },
+    {
+      "Unnamed: 0": "Tách nhóm đặc điểm",
+      "F2": 0.9756433122693398,
+      "std": 0.040742976316665215,
+      "TN": 3314.0,
+      "FP": 52.0,
+      "FN": 20.0,
+      "TP": 3113.0,
+      "AUC": 0.9998237192525696,
+      "BA": 0.9890838692400812
+    },
+    {
+      "Unnamed: 0": "T2 gộp dòng giống nhau",
+      "F2": 1.0,
+      "std": 0.0,
+      "TN": 3366.0,
+      "FP": 0.0,
+      "FN": 0.0,
+      "TP": 3133.0,
+      "AUC": 1.0,
+      "BA": 1.0
+    }
+  ]
+}
